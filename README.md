@@ -10,7 +10,7 @@
 
 ## 🧑💻 About Me ✨
 
-* I'm **13 years old**.
+* I'm **14 years old**.
 * My favorite school subjects are **Math**, **English**, and **Geography**.
 * I love creating projects, learning new technologies, and improving my skills.
 
