@@ -1,6 +1,6 @@
 <div align="center">
 
-# 👋 Hello! I'm **Maciel**
+# 👋 Hello! I'm **Marciel**
 
 <img src="https://share.creavite.co/6939eeceddc583135c6a95f9.gif" width="100%" alt="Banner" />
 
@@ -16,12 +16,20 @@
 
 ---
 
-## 💻 Skills 🚀
+## 💻 Current Tech Stack 🚀
 
-* **HTML** ![Badge](https://img.shields.io/badge/HTML-F06529?style=for-the-badge&logo=html5&logoColor=white)
-* **CSS** ![Badge](https://img.shields.io/badge/CSS-2965F1?style=for-the-badge&logo=css3&logoColor=white)
-* **Learning JavaScript** ![Badge](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-* **Learning VB.NET** ![Badge](https://img.shields.io/badge/VB.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+**Frontend & Web**  
+![HTML](https://img.shields.io/badge/HTML-F06529?style=for-the-badge&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-2965F1?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+
+**General Purpose & Scripting**  
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+
+**Low-Level & Systems**  
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Assembly](https://img.shields.io/badge/Assembly-6E4C13?style=for-the-badge&logoColor=white)
 
 ---
 
